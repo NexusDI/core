@@ -70,7 +70,7 @@ jobs:
         with:
           filter: tree:0
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: 'npm'
@@ -115,7 +115,7 @@ jobs:
           server: ${{ vars.NX_SELF_HOSTED_REMOTE_CACHE_SERVER }}
           read-token: ${{ secrets.NX_CACHE_READ_TOKEN }}
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: 'npm'
@@ -185,7 +185,7 @@ jobs:
           server: ${{ vars.NX_SELF_HOSTED_REMOTE_CACHE_SERVER }}
           read-token: ${{ secrets.NX_CACHE_READ_TOKEN }}
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: 'npm'
@@ -261,7 +261,7 @@ jobs:
           server: ${{ vars.NX_SELF_HOSTED_REMOTE_CACHE_SERVER }}
           read-token: ${{ secrets.NX_CACHE_READ_TOKEN }}
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: 'npm'
@@ -321,7 +321,7 @@ jobs:
           server: ${{ vars.NX_SELF_HOSTED_REMOTE_CACHE_SERVER }}
           read-token: ${{ secrets.NX_CACHE_READ_TOKEN }}
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: 'npm'
@@ -376,7 +376,7 @@ jobs:
         with:
           filter: tree:0
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: 'npm'
@@ -406,7 +406,7 @@ jobs:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: node apps/docs/tools/deploy/docs-changed.mjs "$BASE"
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: steps.changed.outputs.touched == 'true'
         with:
           node-version-file: .nvmrc
@@ -498,7 +498,7 @@ jobs:
           server: ${{ vars.NX_SELF_HOSTED_REMOTE_CACHE_SERVER }}
           read-token: ${{ secrets.NX_CACHE_READ_TOKEN }}
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: 'npm'
@@ -536,7 +536,7 @@ jobs:
           server: ${{ vars.NX_SELF_HOSTED_REMOTE_CACHE_SERVER }}
           read-token: ${{ secrets.NX_CACHE_READ_TOKEN }}
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: 'npm'
@@ -575,7 +575,7 @@ jobs:
           server: ${{ vars.NX_SELF_HOSTED_REMOTE_CACHE_SERVER }}
           read-token: ${{ secrets.NX_CACHE_READ_TOKEN }}
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: 'npm'
@@ -584,7 +584,7 @@ jobs:
 
       - run: npx nx run @nexusdi/cli:build
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22.12.0
 
@@ -601,7 +601,7 @@ jobs:
         with:
           filter: tree:0
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: 'npm'
@@ -637,7 +637,7 @@ jobs:
           server: ${{ vars.NX_SELF_HOSTED_REMOTE_CACHE_SERVER }}
           read-token: ${{ secrets.NX_CACHE_READ_TOKEN }}
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: 'npm'
@@ -705,7 +705,7 @@ jobs:
         with:
           filter: tree:0
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: 'npm'
@@ -761,7 +761,7 @@ jobs:
           server: ${{ vars.NX_SELF_HOSTED_REMOTE_CACHE_SERVER }}
           read-token: ${{ secrets.NX_CACHE_READ_TOKEN }}
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: 'npm'
@@ -775,7 +775,7 @@ jobs:
           LIB: ${{ matrix.lib }}
         run: npx nx run "@nexusdi/$LIB:build" && npx nx run "@nexusdi/$LIB:typecheck"
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ matrix.node }}
 
